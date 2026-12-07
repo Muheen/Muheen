@@ -31,14 +31,3 @@ Learning deep learning and NLP, and looking for an AI/ML internship.
 
 ## 🎓 Education
 ADP in Computer Science, Rifah International University (2022 - 2024)
-
-## 📌 Featured Projects
-| Project | Tech | Highlights |
-|---|---|---|
-| E-Commerce Platform | React, Express, MongoDB, Redis, BullMQ | Atomic stock deduction, webhook-based payments, guest cart merge |
-| SaaS Analytics Dashboard | React, Redux Toolkit, Node, Docker, Nginx | Multi-tenant, RBAC, token rotation, event-driven analytics |
-| AI Interview Platform | React, Node, Gemini AI, Puppeteer | AI-generated questions, PDF resume export |
-| News Classification | Python, scikit-learn, AutoML | Multiple model comparison |
-
-## 📊 GitHub Stats
-![Stats](https://github-readme-stats.vercel.app/api?username=Muheen&show_icons=true&theme=dark)
