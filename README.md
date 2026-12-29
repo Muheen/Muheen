@@ -4,20 +4,23 @@
 
 Turning complex business logic into clean, production-ready web apps.
 
-##  Tech Stack
-- **Frontend:** React.js, Vue.js 3, Tailwind CSS, shadcn/ui
-- **Backend:** Node.js, Express.js, Laravel, REST APIs
-- **Database:** MongoDB, MySQL, Redis
-- **AI/ML:** Python, NumPy, Pandas, scikit-learn
+## Experience
 
-##  What I've Built
-- **Travel booking platforms** (Jetze.ae, Dreamscape, ApnaTicket): GDS/NDC flight APIs, hotel APIs, payment gateway
-- **E-Commerce Platform:** event-driven backend with BullMQ and Redis
-- **Multi-tenant SaaS Analytics Dashboard:** role-based access, Docker, Nginx
-- **AI Interview Preparation Platform:** Google Gemini AI integration
+Ultimabyte
 
-##  Experience
-**Software Developer, Ultimabyte** (03/2026 - Present)
-- Building production flight-booking systems with GDS/NDC airline APIs
-- Vue.js 3 frontend + Laravel backend integration across live travel platforms
-- Payment gateway (Nomod), multi-currency and hotel API integration
+- **B2C Booking Platforms** (Jetze.ae, Townside): GDS/NDC fare aggregation, PNR lifecycle, ticket issuance, hotel booking
+- **B2B Agency Portals** (Dreamscape, Mairvi Travels, Hassan Travels, ADAN Travels, ApnaTicket, Townside): multi-supplier search, group ticketing, role-based access, white-label branding
+- **Travel Pricing and Payments:** multi-currency quote-to-ledger flow, margin and promotion rules, wallets, agent ledgers
+- **Noira E-Commerce Platform:** event-driven architecture, atomic stock and order transactions, asynchronous processing
+- **Multi-Tenant SaaS Analytics:** tenant-level data isolation, access control, idempotent processing, retry with backoff
+
+### Also exploring
+
+Machine learning and NLP, from raw data to evaluated models.<br>
+Agentic AI, LLM fine-tuning and quantitative analysis.
+
+## Tech Stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=ts,react,nextjs,vue,tailwind,nodejs,express,laravel,mongodb,postgres,mysql,redis,docker,nginx,py,sklearn&perline=8" alt="TypeScript, React, Next.js, Vue.js, Tailwind CSS, Node.js, Express, Laravel, MongoDB, PostgreSQL, MySQL, Redis, Docker, Nginx, Python, scikit-learn" />
+</p>
